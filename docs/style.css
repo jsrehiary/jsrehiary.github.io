@@ -656,6 +656,11 @@ h1, h2, h3, h4, h5, h6, .nav-link, .brand-logo, button, input, textarea {
         min-height: auto;
         padding: 4.5rem 0;
     }
+
+    .hero-section {
+        flex-direction: column;
+        align-items: stretch;
+    }
     
     .hero-name-main {
         font-size: 2.8rem;
@@ -673,5 +678,59 @@ h1, h2, h3, h4, h5, h6, .nav-link, .brand-logo, button, input, textarea {
 
     .resume-col {
         padding: 1rem 0;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .container {
+        padding-inline: clamp(1.25rem, 6vw, 1.75rem);
+    }
+
+    .hero-section {
+        padding-top: 7rem;
+    }
+
+    .hero-name-top {
+        font-size: 1.6rem;
+    }
+
+    .hero-name-main {
+        font-size: clamp(1.8rem, 8vw, 2.4rem);
+        letter-spacing: 0.01em;
+    }
+
+    .hero-subtitle {
+        font-size: 0.9rem;
+        letter-spacing: 0.05em;
+        line-height: 1.6;
+        margin-bottom: 1.75rem;
+    }
+
+    .hero-bottom-bar {
+        left: auto;
+        right: auto;
+        width: 100%;
+    }
+
+    .hero-bottom-bar .container {
+        width: 100%;
+    }
+
+    .project-body {
+        padding: 1.15rem;
+    }
+
+    .project-links .btn-pill {
+        padding-inline: 1rem;
+        white-space: normal;
+        text-align: center;
+    }
+
+    .contact-card {
+        padding: 2rem 1.25rem;
+    }
+
+    .contact-card .btn-pill {
+        padding-inline: 1.5rem;
     }
 }
