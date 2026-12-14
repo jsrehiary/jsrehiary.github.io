@@ -156,7 +156,7 @@ h1, h2, h3, h4, h5, h6, .nav-link, .brand-logo, button, input, textarea {
     margin-bottom: 2.5rem;
 }
 
-/* Pill Buttons */
+/* Top-and-bottom outlined buttons */
 .btn-pill-group {
     display: flex;
     gap: 1.2rem;
@@ -165,7 +165,10 @@ h1, h2, h3, h4, h5, h6, .nav-link, .brand-logo, button, input, textarea {
 
 .btn-pill {
     padding: 0.6rem 2.2rem;
-    border-radius: 50px;
+    border: 0;
+    border-top: 1.5px solid rgba(255, 255, 255, 0.35);
+    border-bottom: 1.5px solid rgba(255, 255, 255, 0.35);
+    border-radius: 0;
     font-size: 0.9rem;
     font-weight: 500;
     letter-spacing: 0.03em;
@@ -174,31 +177,29 @@ h1, h2, h3, h4, h5, h6, .nav-link, .brand-logo, button, input, textarea {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-}
-
-.btn-pill-outline {
-    border: 1.5px solid rgba(255, 255, 255, 0.35);
     color: #ffffff;
     background: transparent;
 }
 
-.btn-pill-outline:hover {
-    border-color: var(--accent-blue);
+.btn-pill-outline {
     color: #ffffff;
-    background: var(--accent-blue-subtle);
+}
+
+.btn-pill-outline:hover {
+    border-top-color: var(--accent-blue);
+    border-bottom-color: var(--accent-blue);
+    color: #ffffff;
     transform: translateY(-2px);
 }
 
 .btn-pill-blue {
-    background: var(--accent-blue);
     color: #ffffff;
-    border: 1.5px solid var(--accent-blue);
     font-weight: 600;
 }
 
 .btn-pill-blue:hover {
-    background: #2b7de9;
-    border-color: #2b7de9;
+    border-top-color: var(--accent-blue);
+    border-bottom-color: var(--accent-blue);
     color: #ffffff;
     transform: translateY(-2px);
 }
